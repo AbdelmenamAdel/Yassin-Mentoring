@@ -14,6 +14,8 @@ class BMIScreen extends StatefulWidget {
 
 class _BMIScreenState extends State<BMIScreen> {
   bool isMale = true;
+  double height = 170;
+  int weight = 70, age = 18;
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -88,14 +90,156 @@ class _BMIScreenState extends State<BMIScreen> {
                 ),
               ],
             ),
-           
+
             // ! Height
+            Container(
+              padding: EdgeInsets.all(24),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(12),
+                color: Colors.grey.shade300,
+              ),
+              width: double.infinity,
+
+              child: Column(
+                spacing: 12,
+                children: [
+                  Text("Height", style: TextStyle(fontSize: 32)),
+                  Text(
+                    "${height.toInt()} cm",
+                    style: TextStyle(fontSize: 16, fontWeight: .bold),
+                  ),
+                  Slider(
+                    min: 50,
+                    max: 250,
+                    value: height,
+                    onChanged: (value) {
+                      height = value;
+                      setState(() {});
+                    },
+                    inactiveColor: Colors.white,
+                    activeColor: primaryColor,
+                  ),
+                ],
+              ),
+            ),
             // ! Weight & Age
+            Row(
+              spacing: 12,
+              children: [
+                // ! Weight
+                Expanded(
+                  child: Container(
+                    padding: EdgeInsets.all(24),
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(12),
+                      color: Colors.grey.shade300,
+                    ),
+                    child: Column(
+                      spacing: 8,
+                      children: [
+                        Text("Weight", style: TextStyle(fontSize: 32)),
+                        Text(
+                          "$weight Kg",
+                          style: TextStyle(fontSize: 16, fontWeight: .bold),
+                        ),
+                        Row(
+                          mainAxisAlignment: .spaceEvenly,
+
+                          children: [
+                            FloatingActionButton(
+                              onPressed: () {
+                                weight -= 1;
+                                setState(() {});
+                              },
+                              backgroundColor: primaryColor,
+                              shape: CircleBorder(),
+                              mini: true,
+                              child: Icon(Icons.remove, color: Colors.white),
+                            ),
+                            FloatingActionButton(
+                              onPressed: () {
+                                weight += 1;
+                                setState(() {});
+                              },
+                              backgroundColor: primaryColor,
+                              shape: CircleBorder(),
+                              mini: true,
+                              child: Icon(Icons.add, color: Colors.white),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+                //  ! Age
+                Expanded(
+                  child: Container(
+                    padding: EdgeInsets.all(24),
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(12),
+                      color: Colors.grey.shade300,
+                    ),
+                    child: Column(
+                      spacing: 8,
+                      children: [
+                        Text("Age", style: TextStyle(fontSize: 32)),
+                        Text(
+                          "$age Yrs",
+                          style: TextStyle(fontSize: 16, fontWeight: .bold),
+                        ),
+                        Row(
+                          mainAxisAlignment: .spaceEvenly,
+                          children: [
+                            FloatingActionButton(
+                              onPressed: () {
+                                age -= 1;
+                                setState(() {});
+                              },
+                              backgroundColor: primaryColor,
+                              shape: CircleBorder(),
+                              mini: true,
+                              child: Icon(Icons.remove, color: Colors.white),
+                            ),
+                            FloatingActionButton(
+                              onPressed: () {
+                                age++;
+                                setState(() {});
+                              },
+                              backgroundColor: primaryColor,
+                              shape: CircleBorder(),
+                              mini: true,
+                              child: Icon(Icons.add, color: Colors.white),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ],
+            ),
             // ! Calculate Button
+            Expanded(
+              child: SizedBox(
+                width: double.infinity,
+                child: MaterialButton(
+                  color: primaryColor,
+                  onPressed: () {},
+                  child: Text(
+                    "Calculate",
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: .bold,
+                      color: Colors.white,
+                    ),
+                  ),
+                ),
+              ),
+            ),
           ],
         ),
       ),
     );
   }
 }
-
