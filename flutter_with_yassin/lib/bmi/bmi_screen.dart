@@ -1,4 +1,7 @@
+import 'dart:developer';
+
 import 'package:flutter/material.dart';
+import 'package:flutter_with_yassin/bmi/bmi_result.dart';
 
 import 'custom_bmi_status_item.dart';
 import 'gender_item.dart';
@@ -16,6 +19,47 @@ class _BMIScreenState extends State<BMIScreen> {
   bool isMale = true;
   double height = 170;
   int weight = 70, age = 18;
+  double getBMI() {
+    // ! BMI = weight (kg) ÷ [height (m)]²
+    return weight / ((height / 100) * (height / 100));
+  }
+
+  String getWeightStatus(double bmi) {
+    if (bmi < 18.5) {
+      return "Underweight";
+    } else if (bmi < 25) {
+      return "Normal";
+    } else if (bmi < 30) {
+      return "Overweight";
+    } else {
+      return "Obese";
+    }
+  }
+
+  Color getColor(double bmi) {
+    if (bmi < 18.5) {
+      return Colors.blue;
+    } else if (bmi < 25) {
+      return Colors.green;
+    } else if (bmi < 30) {
+      return Colors.orangeAccent;
+    } else {
+      return Colors.deepOrange;
+    }
+  }
+
+  String getHealthAdvice(double bmi) {
+    if (bmi < 18.5) {
+      return "Consider consulting a healthcare provider.";
+    } else if (bmi < 25) {
+      return "Keep up the good work!";
+    } else if (bmi < 30) {
+      return "Consider making lifestyle changes.";
+    } else {
+      return "Consider consulting a healthcare provider.";
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -225,7 +269,28 @@ class _BMIScreenState extends State<BMIScreen> {
                 width: double.infinity,
                 child: MaterialButton(
                   color: primaryColor,
-                  onPressed: () {},
+                  onPressed: () {
+                    double bmiResult = getBMI();
+                    String status = getWeightStatus(bmiResult);
+                    String advice = getHealthAdvice(bmiResult);
+
+                    log("The BMI is $bmiResult and you'are $status");
+                    log("Health Advice: $advice");
+
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) {
+                          return BMIResult(
+                            bmi: bmiResult,
+                            status: status,
+                            advice: advice,
+                            color: getColor(bmiResult),
+                          );
+                        },
+                      ),
+                    );
+                  },
                   child: Text(
                     "Calculate",
                     style: TextStyle(
