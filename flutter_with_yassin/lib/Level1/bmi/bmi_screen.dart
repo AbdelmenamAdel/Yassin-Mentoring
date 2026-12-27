@@ -1,7 +1,7 @@
 import 'dart:developer';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_with_yassin/bmi/bmi_result.dart';
+import 'package:flutter_with_yassin/Level1/bmi/bmi_result.dart';
 
 import 'custom_bmi_status_item.dart';
 import 'gender_item.dart';
