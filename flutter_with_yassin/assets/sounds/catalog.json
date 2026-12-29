@@ -1,0 +1,858 @@
+{
+  "numbers": [
+    {
+      "file": "numbers/number_zero.mp3",
+      "french": "Zéro",
+      "ipa": "/ze.ʁo/",
+      "english": "Zero"
+    },
+    {
+      "file": "numbers/number_one_sound.mp3",
+      "french": "Un",
+      "ipa": "/œ̃/",
+      "english": "One"
+    },
+    {
+      "file": "numbers/number_two_sound.mp3",
+      "french": "Deux",
+      "ipa": "/dø/",
+      "english": "Two"
+    },
+    {
+      "file": "numbers/number_three_sound.mp3",
+      "french": "Trois",
+      "ipa": "/tʁwa/",
+      "english": "Three"
+    },
+    {
+      "file": "numbers/number_four_sound.mp3",
+      "french": "Quatre",
+      "ipa": "/katʁ/",
+      "english": "Four"
+    },
+    {
+      "file": "numbers/number_five_sound.mp3",
+      "french": "Cinq",
+      "ipa": "/sɛ̃k/",
+      "english": "Five"
+    },
+    {
+      "file": "numbers/number_six_sound.mp3",
+      "french": "Six",
+      "ipa": "/sis/",
+      "english": "Six"
+    },
+    {
+      "file": "numbers/number_seven_sound.mp3",
+      "french": "Sept",
+      "ipa": "/sɛt/",
+      "english": "Seven"
+    },
+    {
+      "file": "numbers/number_eight_sound.mp3",
+      "french": "Huit",
+      "ipa": "/ɥit/",
+      "english": "Eight"
+    },
+    {
+      "file": "numbers/number_nine_sound.mp3",
+      "french": "Neuf",
+      "ipa": "/nœf/",
+      "english": "Nine"
+    },
+    {
+      "file": "numbers/number_ten_sound.mp3",
+      "french": "Dix",
+      "ipa": "/dis/",
+      "english": "Ten"
+    },
+    {
+      "file": "numbers/number_eleven.mp3",
+      "french": "Onze",
+      "ipa": "/ɔ̃z/",
+      "english": "Eleven"
+    },
+    {
+      "file": "numbers/number_twelve.mp3",
+      "french": "Douze",
+      "ipa": "/duz/",
+      "english": "Twelve"
+    },
+    {
+      "file": "numbers/number_thirteen.mp3",
+      "french": "Treize",
+      "ipa": "/tʁɛz/",
+      "english": "Thirteen"
+    },
+    {
+      "file": "numbers/number_fourteen.mp3",
+      "french": "Quatorze",
+      "ipa": "/ka.tɔʁz/",
+      "english": "Fourteen"
+    },
+    {
+      "file": "numbers/number_fifteen.mp3",
+      "french": "Quinze",
+      "ipa": "/kɛ̃z/",
+      "english": "Fifteen"
+    },
+    {
+      "file": "numbers/number_sixteen.mp3",
+      "french": "Seize",
+      "ipa": "/sɛz/",
+      "english": "Sixteen"
+    },
+    {
+      "file": "numbers/number_seventeen.mp3",
+      "french": "Dix-sept",
+      "ipa": "/di.sɛt/",
+      "english": "Seventeen"
+    },
+    {
+      "file": "numbers/number_eighteen.mp3",
+      "french": "Dix-huit",
+      "ipa": "/di.zɥit/",
+      "english": "Eighteen"
+    },
+    {
+      "file": "numbers/number_nineteen.mp3",
+      "french": "Dix-neuf",
+      "ipa": "/diz.nœf/",
+      "english": "Nineteen"
+    },
+    {
+      "file": "numbers/number_twenty.mp3",
+      "french": "Vingt",
+      "ipa": "/vɛ̃/",
+      "english": "Twenty"
+    },
+    {
+      "file": "numbers/number_thirty.mp3",
+      "french": "Trente",
+      "ipa": "/tʁɑ̃t/",
+      "english": "Thirty"
+    },
+    {
+      "file": "numbers/number_forty.mp3",
+      "french": "Quarante",
+      "ipa": "/ka.ʁɑ̃t/",
+      "english": "Forty"
+    },
+    {
+      "file": "numbers/number_fifty.mp3",
+      "french": "Cinquante",
+      "ipa": "/sɛ̃.kɑ̃t/",
+      "english": "Fifty"
+    },
+    {
+      "file": "numbers/number_sixty.mp3",
+      "french": "Soixante",
+      "ipa": "/swa.sɑ̃t/",
+      "english": "Sixty"
+    },
+    {
+      "file": "numbers/number_seventy.mp3",
+      "french": "Soixante-dix",
+      "ipa": "/swa.sɑ̃t.dis/",
+      "english": "Seventy"
+    },
+    {
+      "file": "numbers/number_eighty.mp3",
+      "french": "Quatre-vingts",
+      "ipa": "/ka.tʁə.vɛ̃/",
+      "english": "Eighty"
+    },
+    {
+      "file": "numbers/number_ninety.mp3",
+      "french": "Quatre-vingt-dix",
+      "ipa": "/ka.tʁə.vɛ̃.dis/",
+      "english": "Ninety"
+    },
+    {
+      "file": "numbers/number_hundred.mp3",
+      "french": "Cent",
+      "ipa": "/sɑ̃/",
+      "english": "One Hundred"
+    }
+  ],
+  "colors": [
+    {
+      "file": "colors/black.mp3",
+      "french": "Noir",
+      "ipa": "/nwaʁ/",
+      "english": "Black"
+    },
+    {
+      "file": "colors/white.mp3",
+      "french": "Blanc",
+      "ipa": "/blɑ̃/",
+      "english": "White"
+    },
+    {
+      "file": "colors/red.mp3",
+      "french": "Rouge",
+      "ipa": "/ʁuʒ/",
+      "english": "Red"
+    },
+    {
+      "file": "colors/blue.mp3",
+      "french": "Bleu",
+      "ipa": "/blø/",
+      "english": "Blue"
+    },
+    {
+      "file": "colors/green.mp3",
+      "french": "Vert",
+      "ipa": "/vɛʁ/",
+      "english": "Green"
+    },
+    {
+      "file": "colors/yellow.mp3",
+      "french": "Jaune",
+      "ipa": "/ʒon/",
+      "english": "Yellow"
+    },
+    {
+      "file": "colors/orange.mp3",
+      "french": "Orange",
+      "ipa": "/ɔ.ʁɑ̃ʒ/",
+      "english": "Orange"
+    },
+    {
+      "file": "colors/purple.mp3",
+      "french": "Violet",
+      "ipa": "/vjɔ.lɛ/",
+      "english": "Purple"
+    },
+    {
+      "file": "colors/pink.mp3",
+      "french": "Rose",
+      "ipa": "/ʁoz/",
+      "english": "Pink"
+    },
+    {
+      "file": "colors/brown.mp3",
+      "french": "Marron",
+      "ipa": "/ma.ʁɔ̃/",
+      "english": "Brown"
+    },
+    {
+      "file": "colors/gray.mp3",
+      "french": "Gris",
+      "ipa": "/ɡʁi/",
+      "english": "Gray"
+    },
+    {
+      "file": "colors/dusty_yellow.mp3",
+      "french": "Jaune moutarde",
+      "ipa": "/ʒon mu.taʁd/",
+      "english": "Dusty Yellow"
+    },
+    {
+      "file": "colors/light_blue.mp3",
+      "french": "Bleu clair",
+      "ipa": "/blø klɛʁ/",
+      "english": "Light Blue"
+    },
+    {
+      "file": "colors/dark_blue.mp3",
+      "french": "Bleu foncé",
+      "ipa": "/blø fɔ̃.se/",
+      "english": "Dark Blue"
+    },
+    {
+      "file": "colors/turquoise.mp3",
+      "french": "Turquoise",
+      "ipa": "/tyʁ.kwaz/",
+      "english": "Turquoise"
+    },
+    {
+      "file": "colors/beige.mp3",
+      "french": "Beige",
+      "ipa": "/bɛʒ/",
+      "english": "Beige"
+    },
+    {
+      "file": "colors/gold.mp3",
+      "french": "Doré",
+      "ipa": "/dɔ.ʁe/",
+      "english": "Gold"
+    },
+    {
+      "file": "colors/silver.mp3",
+      "french": "Argenté",
+      "ipa": "/aʁ.ʒɑ̃.te/",
+      "english": "Silver"
+    }
+  ],
+  "family_members": [
+    {
+      "file": "family_members/father.mp3",
+      "french": "Père",
+      "ipa": "/pɛʁ/",
+      "english": "Father"
+    },
+    {
+      "file": "family_members/mother.mp3",
+      "french": "Mère",
+      "ipa": "/mɛʁ/",
+      "english": "Mother"
+    },
+    {
+      "file": "family_members/parents.mp3",
+      "french": "Parents",
+      "ipa": "/pa.ʁɑ̃/",
+      "english": "Parents"
+    },
+    {
+      "file": "family_members/son.mp3",
+      "french": "Fils",
+      "ipa": "/fis/",
+      "english": "Son"
+    },
+    {
+      "file": "family_members/daughter.mp3",
+      "french": "Fille",
+      "ipa": "/fij/",
+      "english": "Daughter"
+    },
+    {
+      "file": "family_members/brother.mp3",
+      "french": "Frère",
+      "ipa": "/fʁɛʁ/",
+      "english": "Brother"
+    },
+    {
+      "file": "family_members/sister.mp3",
+      "french": "Sœur",
+      "ipa": "/sœʁ/",
+      "english": "Sister"
+    },
+    {
+      "file": "family_members/older_brother.mp3",
+      "french": "Frère aîné",
+      "ipa": "/fʁɛʁ ɛ.ne/",
+      "english": "Older Brother"
+    },
+    {
+      "file": "family_members/older_sister.mp3",
+      "french": "Sœur aînée",
+      "ipa": "/sœʁ ɛ.ne/",
+      "english": "Older Sister"
+    },
+    {
+      "file": "family_members/younger_brother.mp3",
+      "french": "Petit frère",
+      "ipa": "/pə.ti fʁɛʁ/",
+      "english": "Younger Brother"
+    },
+    {
+      "file": "family_members/younger_sister.mp3",
+      "french": "Petite sœur",
+      "ipa": "/pə.tit sœʁ/",
+      "english": "Younger Sister"
+    },
+    {
+      "file": "family_members/grand_father.mp3",
+      "french": "Grand-père",
+      "ipa": "/ɡʁɑ̃.pɛʁ/",
+      "english": "Grandfather"
+    },
+    {
+      "file": "family_members/grand_mother.mp3",
+      "french": "Grand-mère",
+      "ipa": "/ɡʁɑ̃.mɛʁ/",
+      "english": "Grandmother"
+    },
+    {
+      "file": "family_members/uncle.mp3",
+      "french": "Oncle",
+      "ipa": "/ɔ̃kl/",
+      "english": "Uncle"
+    },
+    {
+      "file": "family_members/aunt.mp3",
+      "french": "Tante",
+      "ipa": "/tɑ̃t/",
+      "english": "Aunt"
+    },
+    {
+      "file": "family_members/cousin_male.mp3",
+      "french": "Cousin",
+      "ipa": "/ku.zɛ̃/",
+      "english": "Cousin (male)"
+    },
+    {
+      "file": "family_members/cousin_female.mp3",
+      "french": "Cousine",
+      "ipa": "/ku.zin/",
+      "english": "Cousin (female)"
+    },
+    {
+      "file": "family_members/husband.mp3",
+      "french": "Mari",
+      "ipa": "/ma.ʁi/",
+      "english": "Husband"
+    },
+    {
+      "file": "family_members/wife.mp3",
+      "french": "Femme",
+      "ipa": "/fam/",
+      "english": "Wife"
+    },
+    {
+      "file": "family_members/baby.mp3",
+      "french": "Bébé",
+      "ipa": "/be.be/",
+      "english": "Baby"
+    }
+  ],
+  "phrases": [
+    {
+      "file": "phrases/dont_forget_to_subscribe.mp3",
+      "french": "N'oubliez pas de vous abonner",
+      "ipa": "",
+      "english": "Don't forget to subscribe"
+    },
+    {
+      "file": "phrases/i_love_programming.mp3",
+      "french": "J'adore la programmation",
+      "ipa": "",
+      "english": "I love programming"
+    },
+    {
+      "file": "phrases/programming_is_easy.mp3",
+      "french": "La programmation est facile",
+      "ipa": "",
+      "english": "Programming is easy"
+    },
+    {
+      "file": "phrases/where_are_you_going.mp3",
+      "french": "Où vas-tu ?",
+      "ipa": "",
+      "english": "Where are you going?"
+    },
+    {
+      "file": "phrases/what_is_your_name.mp3",
+      "french": "Comment tu t'appelles ?",
+      "ipa": "",
+      "english": "What is your name?"
+    },
+    {
+      "file": "phrases/i_love_anime.mp3",
+      "french": "J'adore les animés",
+      "ipa": "",
+      "english": "I love anime"
+    },
+    {
+      "file": "phrases/how_are_you_feeling.mp3",
+      "french": "Comment te sens-tu ?",
+      "ipa": "",
+      "english": "How are you feeling?"
+    },
+    {
+      "file": "phrases/are_you_coming.mp3",
+      "french": "Est-ce que tu viens ?",
+      "ipa": "",
+      "english": "Are you coming?"
+    },
+    {
+      "file": "phrases/yes_im_coming.mp3",
+      "french": "Oui, je viens",
+      "ipa": "",
+      "english": "Yes, I'm coming"
+    },
+    {
+      "file": "phrases/my_name_is.mp3",
+      "french": "Je m'appelle...",
+      "ipa": "",
+      "english": "My name is..."
+    },
+    {
+      "file": "phrases/nice_to_meet_you.mp3",
+      "french": "Enchanté de vous rencontrer",
+      "ipa": "",
+      "english": "Nice to meet you"
+    },
+    {
+      "file": "phrases/how_are_you.mp3",
+      "french": "Comment allez-vous ?",
+      "ipa": "",
+      "english": "How are you? (formal)"
+    },
+    {
+      "file": "phrases/im_fine_thank_you.mp3",
+      "french": "Je vais bien, merci",
+      "ipa": "",
+      "english": "I'm fine, thank you"
+    },
+    {
+      "file": "phrases/i_am_learning_french.mp3",
+      "french": "J'apprends le français",
+      "ipa": "",
+      "english": "I am learning French"
+    },
+    {
+      "file": "phrases/do_you_speak_english.mp3",
+      "french": "Parlez-vous anglais ?",
+      "ipa": "",
+      "english": "Do you speak English?"
+    },
+    {
+      "file": "phrases/i_dont_understand.mp3",
+      "french": "Je ne comprends pas",
+      "ipa": "",
+      "english": "I don't understand"
+    },
+    {
+      "file": "phrases/can_you_repeat_please.mp3",
+      "french": "Pouvez-vous répéter, s'il vous plaît ?",
+      "ipa": "",
+      "english": "Can you repeat, please?"
+    },
+    {
+      "file": "phrases/speak_slowly_please.mp3",
+      "french": "Parlez plus lentement, s'il vous plaît",
+      "ipa": "",
+      "english": "Speak more slowly, please"
+    },
+    {
+      "file": "phrases/what_does_this_mean.mp3",
+      "french": "Qu'est-ce que cela veut dire ?",
+      "ipa": "",
+      "english": "What does this mean?"
+    },
+    {
+      "file": "phrases/where_is_the_bathroom.mp3",
+      "french": "Où sont les toilettes ?",
+      "ipa": "",
+      "english": "Where is the bathroom?"
+    },
+    {
+      "file": "phrases/how_much_is_it.mp3",
+      "french": "Combien ça coûte ?",
+      "ipa": "",
+      "english": "How much is it?"
+    },
+    {
+      "file": "phrases/i_would_like_a_coffee.mp3",
+      "french": "Je voudrais un café, s'il vous plaît",
+      "ipa": "",
+      "english": "I would like a coffee, please"
+    },
+    {
+      "file": "phrases/the_bill_please.mp3",
+      "french": "L'addition, s'il vous plaît",
+      "ipa": "",
+      "english": "The bill, please"
+    },
+    {
+      "file": "phrases/i_am_hungry.mp3",
+      "french": "J'ai faim",
+      "ipa": "",
+      "english": "I am hungry"
+    },
+    {
+      "file": "phrases/i_am_thirsty.mp3",
+      "french": "J'ai soif",
+      "ipa": "",
+      "english": "I am thirsty"
+    },
+    {
+      "file": "phrases/what_time_is_it.mp3",
+      "french": "Quelle heure est-il ?",
+      "ipa": "",
+      "english": "What time is it?"
+    },
+    {
+      "file": "phrases/have_a_good_day.mp3",
+      "french": "Passez une bonne journée",
+      "ipa": "",
+      "english": "Have a good day"
+    },
+    {
+      "file": "phrases/see_you_tomorrow.mp3",
+      "french": "À demain",
+      "ipa": "",
+      "english": "See you tomorrow"
+    },
+    {
+      "file": "phrases/good_luck.mp3",
+      "french": "Bonne chance",
+      "ipa": "",
+      "english": "Good luck"
+    },
+    {
+      "file": "phrases/congratulations.mp3",
+      "french": "Félicitations",
+      "ipa": "",
+      "english": "Congratulations"
+    }
+  ],
+  "greetings": [
+    {
+      "file": "greetings/hello.mp3",
+      "french": "Bonjour",
+      "ipa": "/bɔ̃.ʒuʁ/",
+      "english": "Hello / Good morning"
+    },
+    {
+      "file": "greetings/good_evening.mp3",
+      "french": "Bonsoir",
+      "ipa": "/bɔ̃.swaʁ/",
+      "english": "Good evening"
+    },
+    {
+      "file": "greetings/good_night.mp3",
+      "french": "Bonne nuit",
+      "ipa": "/bɔn nɥi/",
+      "english": "Good night"
+    },
+    {
+      "file": "greetings/hi.mp3",
+      "french": "Salut",
+      "ipa": "/sa.ly/",
+      "english": "Hi / Bye (informal)"
+    },
+    {
+      "file": "greetings/goodbye.mp3",
+      "french": "Au revoir",
+      "ipa": "/o ʁə.vwaʁ/",
+      "english": "Goodbye"
+    },
+    {
+      "file": "greetings/thank_you.mp3",
+      "french": "Merci",
+      "ipa": "/mɛʁ.si/",
+      "english": "Thank you"
+    },
+    {
+      "file": "greetings/thank_you_very_much.mp3",
+      "french": "Merci beaucoup",
+      "ipa": "/mɛʁ.si bo.ku/",
+      "english": "Thank you very much"
+    },
+    {
+      "file": "greetings/youre_welcome.mp3",
+      "french": "De rien",
+      "ipa": "/də ʁjɛ̃/",
+      "english": "You're welcome"
+    },
+    {
+      "file": "greetings/please.mp3",
+      "french": "S'il vous plaît",
+      "ipa": "/sil vu plɛ/",
+      "english": "Please"
+    },
+    {
+      "file": "greetings/excuse_me.mp3",
+      "french": "Excusez-moi",
+      "ipa": "/ɛk.sky.ze mwa/",
+      "english": "Excuse me"
+    },
+    {
+      "file": "greetings/sorry.mp3",
+      "french": "Pardon",
+      "ipa": "/paʁ.dɔ̃/",
+      "english": "Sorry"
+    },
+    {
+      "file": "greetings/welcome.mp3",
+      "french": "Bienvenue",
+      "ipa": "/bjɛ̃.və.ny/",
+      "english": "Welcome"
+    }
+  ],
+  "days": [
+    {
+      "file": "days/monday.mp3",
+      "french": "Lundi",
+      "ipa": "/lœ̃.di/",
+      "english": "Monday"
+    },
+    {
+      "file": "days/tuesday.mp3",
+      "french": "Mardi",
+      "ipa": "/maʁ.di/",
+      "english": "Tuesday"
+    },
+    {
+      "file": "days/wednesday.mp3",
+      "french": "Mercredi",
+      "ipa": "/mɛʁ.kʁə.di/",
+      "english": "Wednesday"
+    },
+    {
+      "file": "days/thursday.mp3",
+      "french": "Jeudi",
+      "ipa": "/ʒø.di/",
+      "english": "Thursday"
+    },
+    {
+      "file": "days/friday.mp3",
+      "french": "Vendredi",
+      "ipa": "/vɑ̃.dʁə.di/",
+      "english": "Friday"
+    },
+    {
+      "file": "days/saturday.mp3",
+      "french": "Samedi",
+      "ipa": "/sam.di/",
+      "english": "Saturday"
+    },
+    {
+      "file": "days/sunday.mp3",
+      "french": "Dimanche",
+      "ipa": "/di.mɑ̃ʃ/",
+      "english": "Sunday"
+    }
+  ],
+  "animals": [
+    {
+      "file": "animals/cat.mp3",
+      "french": "Le chat",
+      "ipa": "/lə ʃa/",
+      "english": "Cat"
+    },
+    {
+      "file": "animals/dog.mp3",
+      "french": "Le chien",
+      "ipa": "/lə ʃjɛ̃/",
+      "english": "Dog"
+    },
+    {
+      "file": "animals/bird.mp3",
+      "french": "L'oiseau",
+      "ipa": "/lwa.zo/",
+      "english": "Bird"
+    },
+    {
+      "file": "animals/fish.mp3",
+      "french": "Le poisson",
+      "ipa": "/lə pwa.sɔ̃/",
+      "english": "Fish"
+    },
+    {
+      "file": "animals/horse.mp3",
+      "french": "Le cheval",
+      "ipa": "/lə ʃə.val/",
+      "english": "Horse"
+    },
+    {
+      "file": "animals/cow.mp3",
+      "french": "La vache",
+      "ipa": "/la vaʃ/",
+      "english": "Cow"
+    },
+    {
+      "file": "animals/rabbit.mp3",
+      "french": "Le lapin",
+      "ipa": "/lə la.pɛ̃/",
+      "english": "Rabbit"
+    },
+    {
+      "file": "animals/lion.mp3",
+      "french": "Le lion",
+      "ipa": "/lə ljɔ̃/",
+      "english": "Lion"
+    },
+    {
+      "file": "animals/elephant.mp3",
+      "french": "L'éléphant",
+      "ipa": "/le.le.fɑ̃/",
+      "english": "Elephant"
+    },
+    {
+      "file": "animals/monkey.mp3",
+      "french": "Le singe",
+      "ipa": "/lə sɛ̃ʒ/",
+      "english": "Monkey"
+    },
+    {
+      "file": "animals/butterfly.mp3",
+      "french": "Le papillon",
+      "ipa": "/lə pa.pi.jɔ̃/",
+      "english": "Butterfly"
+    },
+    {
+      "file": "animals/turtle.mp3",
+      "french": "La tortue",
+      "ipa": "/la tɔʁ.ty/",
+      "english": "Turtle"
+    }
+  ],
+  "food": [
+    {
+      "file": "food/bread.mp3",
+      "french": "Le pain",
+      "ipa": "/lə pɛ̃/",
+      "english": "Bread"
+    },
+    {
+      "file": "food/croissant.mp3",
+      "french": "Le croissant",
+      "ipa": "/lə kʁwa.sɑ̃/",
+      "english": "Croissant"
+    },
+    {
+      "file": "food/water.mp3",
+      "french": "L'eau",
+      "ipa": "/lo/",
+      "english": "Water"
+    },
+    {
+      "file": "food/coffee.mp3",
+      "french": "Le café",
+      "ipa": "/lə ka.fe/",
+      "english": "Coffee"
+    },
+    {
+      "file": "food/milk.mp3",
+      "french": "Le lait",
+      "ipa": "/lə lɛ/",
+      "english": "Milk"
+    },
+    {
+      "file": "food/apple.mp3",
+      "french": "La pomme",
+      "ipa": "/la pɔm/",
+      "english": "Apple"
+    },
+    {
+      "file": "food/banana.mp3",
+      "french": "La banane",
+      "ipa": "/la ba.nan/",
+      "english": "Banana"
+    },
+    {
+      "file": "food/cheese.mp3",
+      "french": "Le fromage",
+      "ipa": "/lə fʁɔ.maʒ/",
+      "english": "Cheese"
+    },
+    {
+      "file": "food/chicken.mp3",
+      "french": "Le poulet",
+      "ipa": "/lə pu.lɛ/",
+      "english": "Chicken"
+    },
+    {
+      "file": "food/rice.mp3",
+      "french": "Le riz",
+      "ipa": "/lə ʁi/",
+      "english": "Rice"
+    },
+    {
+      "file": "food/cake.mp3",
+      "french": "Le gâteau",
+      "ipa": "/lə ɡa.to/",
+      "english": "Cake"
+    },
+    {
+      "file": "food/orange_juice.mp3",
+      "french": "Le jus d'orange",
+      "ipa": "/lə ʒy dɔ.ʁɑ̃ʒ/",
+      "english": "Orange Juice"
+    }
+  ]
+}
